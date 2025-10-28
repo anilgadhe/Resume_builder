@@ -20,7 +20,7 @@ app.use(express.json());
 app.use(
   cors({
     origin: [
-      "https://resume-builder-eight-beta-44.vercel.app/",  // your deployed frontend
+      "https://resume-builder-eight-beta-44.vercel.app",  // your deployed frontend
       "http://localhost:5173",             // for local testing
     ],
     methods: ["GET", "POST", "PUT", "DELETE"],
